@@ -1,0 +1,45 @@
+{
+  "register": {
+    "valid_emails": [
+      "test@qq.com",
+      "user@gmail.com",
+      "admin@company.com",
+      "test.user@example.co.uk",
+      "user+tag@example.com"
+    ],
+    "invalid_emails": [
+      "test",
+      "test.com",
+      "test@",
+      "@example.com",
+      "",
+      "test@@example.com",
+      "test@.com"
+    ],
+    "passwords": {
+      "weak": ["123", "123456", "abcdef", "password"],
+      "medium": ["abc123", "test456", "pass789"],
+      "strong": ["Test@123456", "Pass#word1", "MyP@ssw0rd"]
+    }
+  },
+  "environments": {
+    "dev": {
+      "app_package": "com.qianxin.pro.dev",
+      "app_activity": ".MainActivity"
+    },
+    "test": {
+      "app_package": "com.qianxin.pro.test",
+      "app_activity": ".MainActivity"
+    },
+    "prod": {
+      "app_package": "com.qianxin.pro",
+      "app_activity": ".MainActivity"
+    }
+  },
+  "vas_services": {
+    "home_entry": ["云存储", "流量充值", "短信报警", "智能服务", "离线监测", "去广告", "时光相册", "终身云存储"],
+    "me_entry": ["流量充值", "短信报警", "云存储"],
+    "smart_sub_services": ["老人看护", "宠物监测", "厨房安全", "室内外监测"],
+    "payment_packages": ["com.eg.android.AlipayGphone", "com.tencent.mm"]
+  }
+}

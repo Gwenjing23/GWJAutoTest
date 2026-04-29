@@ -1,0 +1,24 @@
+# Appium自动化测试依赖
+
+# 核心依赖
+appium-python-client>=2.11.0
+selenium>=4.15.0
+
+# 测试框架
+pytest>=7.4.0
+pytest-html>=4.1.0
+pytest-xdist>=3.3.0
+pytest-rerunfailures>=12.0
+pytest-ordering>=0.6
+
+# 报告工具
+allure-pytest>=2.13.0
+
+# 工具库
+PyYAML>=6.0.1
+python-dotenv>=1.0.0
+requests>=2.31.0
+Pillow>=10.0.0
+
+# 日志
+loguru>=0.7.0

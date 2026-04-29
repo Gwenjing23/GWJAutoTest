@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Reports and Logs
+reports/
+logs/
+*.log
+
+# Test data
+data/*.xlsx
+data/*.csv
+!data/.gitkeep
+
+# Screenshots
+screenshots/
+
+# Allure
+allure-results/
+allure-report/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App files
+*.apk
+*.ipa
+*.app
+
+# 临时缓存（UI dump、WebView DOM 等）
+.cache/
+
+# Chromedriver（环境相关，通过 scripts/chromedriver_114.zip 解压获取）
+chromedriver_114/
